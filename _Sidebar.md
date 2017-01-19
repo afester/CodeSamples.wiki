@@ -1,5 +1,5 @@
-* Overview
-* Second page
+* [[Home]]
+* [[Second page]]
 * Development notes
  * General
  * Code guidelines
