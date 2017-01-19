@@ -1,6 +1,6 @@
 * Overview
 * Development notes
 
-** General
-** Code guidelines
-** Other stuff
+ * General
+ * Code guidelines
+ * Other stuff
